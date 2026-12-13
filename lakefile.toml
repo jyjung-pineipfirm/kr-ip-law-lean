@@ -1,6 +1,6 @@
 name = "pine_ip_law"
 version = "1.1.0"
-defaultTargets = ["Models", "Audit", "Logic", "LogicAudit"]
+defaultTargets = ["Models", "Audit", "Logic", "LogicAudit", "DraftFacts", "Drafting", "DraftingAudit", "DraftLayoutFacts", "DraftLayout"]
 
 [[lean_lib]]
 name = "Models"
@@ -13,3 +13,18 @@ name = "Logic"
 
 [[lean_lib]]
 name = "LogicAudit"
+
+[[lean_lib]]
+name = "DraftFacts"
+
+[[lean_lib]]
+name = "Drafting"
+
+[[lean_lib]]
+name = "DraftingAudit"
+
+[[lean_lib]]
+name = "DraftLayoutFacts"
+
+[[lean_lib]]
+name = "DraftLayout"
