@@ -1,0 +1,9 @@
+name = "pine_ip_law"
+version = "1.0.0"
+defaultTargets = ["Models", "Audit"]
+
+[[lean_lib]]
+name = "Models"
+
+[[lean_lib]]
+name = "Audit"

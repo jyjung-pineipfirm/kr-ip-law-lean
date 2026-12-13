@@ -1,0 +1,5 @@
+case	target	effective	number	old	current	phrase_then	phrase_now	url	sha256
+A1	P:203:2:0	20140121	12313	live	live	1	0	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=150428&efYd=20140121&chrClsCd=010202&ancYnChk=0	a0eb6513fa3efd9d5de6ac7d715bc8dca14efd45cd385847242a84ca58993900
+A2	G:50:0:0	20120101	23344	live	deleted	1	0	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=119117&efYd=20120101&chrClsCd=010202&ancYnChk=0	43b1d7ffcab3db37d8b4780dbab463c736fb3a5333678dd9917cd79a1a419779
+A3	F:10:1:10	20090701	82	live	deleted	1	0	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=95248&efYd=20090701&chrClsCd=010202&ancYnChk=0	b404db759710984dcc89e3ee5ca148f98e8ccf725f815d0f52ca0bbf1a0d2f52
+A4	Xd:37:4:0	20080229	20678	live	missing	1	0	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=85276&efYd=20080229&chrClsCd=010202&ancYnChk=0	2c6d22b4f6f65a94ab2cc626e09085c4191c6dbb0a1119c175ad20ad0a0e3d9f

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "이 조사와 검증 자료를 이용할 때는 파인특허법률사무소, 조사 제목, 기준일 및 저장소 주소를 함께 밝혀 주세요."
+title: "한국 지식재산 법령의 인용 오류 조사"
+authors:
+  - name: "파인특허법률사무소"
+version: "1.0.0"
+date-released: "2026-12-13"
+repository-code: "https://github.com/jyjung-pineipfirm/kr-ip-law-lean"
+url: "https://github.com/jyjung-pineipfirm/kr-ip-law-lean"
+keywords:
+  - "지식재산권"
+  - "대한민국 법령"
+  - "PCT"
+  - "Lean 4"
+preferred-citation:
+  type: report
+  title: "한국 지식재산 법령의 인용 오류 조사"
+  authors:
+    - name: "파인특허법률사무소"
+  year: 2026
+  month: 12
+  date-published: "2026-12-13"
+  url: "https://github.com/jyjung-pineipfirm/kr-ip-law-lean"
