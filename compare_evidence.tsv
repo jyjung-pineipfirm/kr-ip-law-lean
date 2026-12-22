@@ -1,0 +1,374 @@
+topic	office	kind	key	version	url	sha256
+K01	kr	article	P:47:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	c97d77d57e88b40201fceb111a795d5ca8201a6450873640c0d9097763a46830
+K01	kr	article	P:54:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	73e31bc56da545fef2469aa2c3feecf152ba109506df218fc3a57d29ccaa9010
+K01	kr	article	P:54:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	5438d6b232913edad230be79ca1e91bac307a188a93f4537cff35696cb041742
+K01	kr	article	P:55:1:1	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	f333d498b6c774b075b4967ac30615a5ab51671cd14cf1f82a3c4e8787ebdd73
+K01	kr	article	U:11:0:0	20251001	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277207&efYd=20251001&chrClsCd=010202&ancYnChk=0	b5a3fa8b46afa362c9db84188e971c68a170b5a9383ee6eab01ec52728a421f4
+K01	kr	article	D:51:2:0	20251128	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277191&efYd=20251128&chrClsCd=010202&ancYnChk=0	1f3d5b5c863f8a2c40308c9c33fc028e21a9cba02151e966072333fe55e4498a
+K01	kr	article	D:51-3:1:0	20251128	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277191&efYd=20251128&chrClsCd=010202&ancYnChk=0	f546bd776d5c56f2027c0ec41bd5193bb24c810b07f1868ccea969affc60613b
+K01	kr	amendment	D:19494	[시행 2023. 12. 21.] [법률 제19494호, 2023. 6. 20., 일부개정]	https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=001871&lsRvsGubun=all	12355e445c25fc4501405bd5cec3476b8c7d8f1978ad2184552fd195d42499a0
+K01	kr	bill	2222678	2026-11-11	https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2222678/detailRP	e6913ba95f845208a711039d76e5a80e69b69e18d2ed9b1957ea6aa004e318fc
+K01	-	PCT	r26bis	r26bis.3	https://www.wipo.int/en/web/pct-system/texts/rules/r26bis	64eb3f258a1f91299896093c60768092a9e4bbcdd066d93bf15b76eeaf8dfe7d
+K01	-	PCT	r49ter	r49ter.1,r49ter.2	https://www.wipo.int/en/web/pct-system/texts/rules/r49ter	7fb60fe91b533945dbb3526e2a96e014722d276d214784f6b2d968888bb0c02a
+K01	-	passage	PLT Art. 13(2)	2000-06-01	https://www.wipo.int/wipolex/en/text/494543	2d963a4c2866d2c0ce60404b55877063b71fa6411026b7712cf3f909c2625dd9
+K01	us	passage	37 CFR 1.55(c)	2026-12-01	https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-01/title-37?part=1&section=1.55	a647bcbcbb3e34673c94faf9f9ee6481b2ec31fda9eddd57911cf81dbcd9f5a4
+K01	ep	passage	EPC Art. 122(1)	EPC 2020	https://www.epo.org/en/legal/epc/2020/a122.html	80ce4cff3a4fda8452514fd53366f8d68717e06898947631cf39a0910dc8260d
+K01	jp	passage	施行規則 27の4の2(2)	20260521	https://laws.e-gov.go.jp/api/2/law_data/335M50000400010_20260521_508M60000400043?response_format=xml	731b559768ded0fcf7dfa560065f8e15d61905a8aa6692c7d5d019c2585ce730
+K01	cn	passage	细则 36	2023-12-11	https://www.gov.cn/zhengce/content/202312/content_6921633.htm	6a7e7654501eb9b4932fcf01ed68b64a1b7c16cd852f8c3fc7779ca32a502603
+K01	cn	passage	细则 128	2023-12-11	https://www.gov.cn/zhengce/content/202312/content_6921633.htm	eacb388a6ab37f271f5aad1bd9a7a255043d2daa5c55842282ec3379b0cc42d9
+K01,K02,K09	-	PCT	부적합 통보	2026-09-03	https://www.wipo.int/en/web/pct-system/texts/reservations/res_incomp	10f50a5b13d0399ef82231bf7830a14da7d5c848c489c9744d626be103f4d9f7
+K01,K02,K09,K13	kr	passage	특허법조약 가입 추진 발표	2025-12-01	https://www.kipo.go.kr/ko/kpoBultnDetail.do?menuCd=SCD0200618&ntatcSeq=20703&aprchId=BUT0000029&sysCd=SCD02	a4a0a2c01ea1d40318c72b61fcc3e4518a75c14bcf7d86247e8fa511b9aba1c6
+K01,K08	us	passage	35 USC 119(a)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partII-chap11-sec119.htm	80155468f5925a0134fe67de5f41e932272385603e349cc12e0768b192ca6671
+K01,K09,K13	kr	passage	행정절차법 제16조	2023-03-24	https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=239291&efYd=20230324&chrClsCd=010202&ancYnChk=0	7090679bf6dd977409eb61a9e6e85d5fb4378aa9b24e4baf52412cca6aeba0b8
+K01,K09,K13	kr	passage	행정절차법 시행령 제2조	2023-08-01	https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=253247&efYd=20230801&chrClsCd=010202&ancYnChk=0	dbc6b4090c2058274d3795d0f697222bf79e1f91ca96d807713ff500573bf9f1
+K01,K09,K14	ep	passage	EPC R. 136(1), (3)	EPC 2020	https://www.epo.org/en/legal/epc/2020/r136.html	c3ff0d818457300577c39bee024c0bfb04a8dcf438a6eef844cd1aca6b1ba133
+K01,K13	jp	passage	特許法 43の2(1)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	2392fc6b93b1ccd2575dbb18bc933c211ef0e1f2c438d2f22f6558a22acd37aa
+K02	kr	article	P:47:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	c97d77d57e88b40201fceb111a795d5ca8201a6450873640c0d9097763a46830
+K02	kr	article	P:54:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	73e31bc56da545fef2469aa2c3feecf152ba109506df218fc3a57d29ccaa9010
+K02	kr	article	P:54:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	5438d6b232913edad230be79ca1e91bac307a188a93f4537cff35696cb041742
+K02	kr	article	Pr:99-2:1:1	20260514	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286191&efYd=20260514&chrClsCd=010202&ancYnChk=0	168382b3aa8b30776a68eca60f96953621e673e37879542b0212d64b32b5194e
+K02	kr	article	Pr:99-2:1:2	20260514	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286191&efYd=20260514&chrClsCd=010202&ancYnChk=0	f9a105ff63818f265bb510103cfa8e0eaefbd12305ae0d73aecc451d9104c88e
+K02	kr	article	Pr:99-2:2:0	20260514	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286191&efYd=20260514&chrClsCd=010202&ancYnChk=0	c1d8c49f28aa7d1f36b6af58ac5954bcca312b6b44bb8e893462c9a66d566d22
+K02	-	PCT	r20	r20.5,r20.8	https://www.wipo.int/en/web/pct-system/texts/rules/r20	c786fe7aece69d433fb71adaea52a2bf827a108a514ef0968d5062f7f89d0dfc
+K02	-	passage	PLT Art. 5(6)	2000-06-01	https://www.wipo.int/wipolex/en/text/494543	a558659613fdee10a17b219c2e2f19bdc9e58c9f5036b4ab26f0056f4a06abc6
+K02	us	passage	37 CFR 1.57(b)	2026-12-01	https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-01/title-37?part=1&section=1.57	d69e818773ba5962e3668bbbea8e833904991655b26c2a1db8fbb6098dc3c8d2
+K02	ep	passage	EPC R. 56(3)	EPC 2020	https://www.epo.org/en/legal/epc/2020/r56.html	f37c9d0f1641fb38adf112873879108262ae4302b6ee533222b77a826d722fc9
+K02	jp	passage	特許法 38の4(4)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	34efe8ad19e5c8d16abaef7f5a697ec16f3d111597c32fddcf8760c03e405244
+K02	cn	passage	细则 45	2023-12-11	https://www.gov.cn/zhengce/content/202312/content_6921633.htm	cc8acbed3209d9372ca94d2e4b31a095079a2e91a7948b57e6a3e6b6826a8679
+K02	cn	passage	细则 46	2023-12-11	https://www.gov.cn/zhengce/content/202312/content_6921633.htm	f4a4e0a860f18a974d7b6723a5b1482e469d19d10cf37265aa96719baebe81bc
+K03	kr	article	P:127:0:1	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	ebb51edaee17864ed3fba3db6d5fd4e230850562dde7f8108305b939d64e5b7f
+K03	kr	article	P:127:0:2	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	ac6c39117cce0c88a0c3b487277221d02d7274795f6559824e439c904adbb774
+K03	kr	case	2007후3356	대법원	https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282007%ED%9B%843356%29	a7fb59824885b7a09b6de8cf1d29b6ea4c3e50a360feb58bc3524b736eca777c
+K03	kr	file	특허법원 국제지식재산권법연구센터 연구보고서	2022 PDF 28	https://file.scourt.go.kr/dcboard/1652329368527_132248.pdf	9fec5e851e1cfa00f226a47bcfa3268d91cb060190d4e5a9e88b60d74bb66a9f
+K03	us	passage	35 USC 271(b)-(c)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partIII-chap28-sec271.htm	efab75b25d379c02834522504bfa0439813db15ef1b45a573b0d807719046f2a
+K03	ep	passage	UPCA Art. 26	2013-02-19	http://publications.europa.eu/resource/celex/42013A0620%2801%29	bfc678fe08c75bf62e11b7f7c1136fdf8d5f038347d11510f7126ba117beb60a
+K03	jp	passage	特許法 101	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	54c1d5d6b6ce4dd73c2e99faac6e1cc1b1f1bc5bdc63913466fc33139baa3ac0
+K03	cn	passage	法释〔2016〕1号 21 (2020)	2020-12-29	https://www.court.gov.cn/xinshidai/xiangqing/282641.html	45f97096896d4b19f8fd404fe54f77f18927490dc2ea54395837238d8f82694e
+K04	kr	article	P:118:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	60062332da5e9c57dccd6086be401fd57c9dd529851d8ef90144773bd51d8881
+K04	kr	article	P:118:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	bf6bb7f652197fd48d05a2c5c3d06f64bfdde265b24660a299978640415f8b9f
+K04	kr	article	P:118:3:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	f2bcca15aa10cb01c14228fdfaba9c6d1397d2c8c1cd909f20759e786c37f3d4
+K04	us	file	Datatreasury v. Wells Fargo	2008-04-07 No. 2007-1317	https://www.cafc.uscourts.gov/opinions-orders/07-1317.pdf	9a01754ad2fff7e620d292a0a542387c60df79ce9f452fa1a34c9a9e1c391773
+K04	ep	passage	Patents Act 1977 (UK) s 33(1)-(3)	2026-12-22	https://www.legislation.gov.uk/ukpga/1977/37/section/33	058bd51e66d720f79a9f6824d253707353187f038e6f579db441ea17f885e3ae
+K04	ep	passage	Ley 24/2015 (ES) art. 79.2	2026-12-22	https://www.boe.es/buscar/act.php?id=BOE-A-2015-8328	b7c7c607ac1e7aefaae60fd421a91c3c0526ac9d6ad280bc40871cd488eb1738
+K04	ep	passage	PatG § 15(3)	2026-12-22	https://www.gesetze-im-internet.de/patg/__15.html	ff903ee12f48b419caf8cd05c94643603753f157eda3b1ec1d2c55c8f0145a5e
+K04	jp	passage	特許法 99	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	668e9c0ca7231093bf125b122dc5e31cee23b54db280710fc7fd8e97c2cb4365
+K04	cn	passage	法释〔2004〕20号 24 (2020)	2020-12-29	https://www.court.gov.cn/xinshidai/xiangqing/282641.html	0d572ae43686d6d005d7145f4cf089601fe0a70ab9ac8649ae51d6ff0921e612
+K05	kr	article	P:136:8:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	9bde257e46ba00ead9912148a13bc4637b7defa9bac3a377fbfdb51fee1aff9b
+K05	kr	article	P:132-3:3:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	e3b72384f718232109ce5413c5d7cdb7f1c314fa3b6b1ed764a3b0dcd35cde56
+K05	kr	article	P:133-2:4:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	f832ff730a490dfaa026142b33b947a52d3e8b6c07b236d6fc5c17943cc6b8ab
+K05	kr	article	P:119:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	82b06a98bae025953a667ac098bf01b41e2b49304b8f6acb762fc959357c1f08
+K05	kr	article	P:215:0:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	49c0da54205c0f8240829f610f640eeb00c373d24e8525469c33daa7e990db7b
+K05	kr	article	P:118:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	60062332da5e9c57dccd6086be401fd57c9dd529851d8ef90144773bd51d8881
+K05	kr	article	P:100:4:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	b22a1d75dc25b36f92355562a3c328aee648a2fd514e2f27a4977fe92050a751
+K05	kr	article	P:102:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	9e881f50d7d485dda480f26aba96e29daab472f6d82fd6ec0747fefdc1133478
+K05	kr	article	I:10:1:0	20251001	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277197&efYd=20251001&chrClsCd=010202&ancYnChk=0	d0bf13c821d3e8ee30eb09c9168dc62bc28f610db68dd628a16a41d653af529a
+K05	kr	bill	2223731	2026-12-08	https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2223731/detailRP	a73d884458158efce06ec387151b7bd54714feea40b3dc512c4e03be7c70ea2c
+K05	us	passage	37 CFR 1.172(a)	2026-12-01	https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-01/title-37?part=1&section=1.172	62a7a32c9a3054137116f340b9d695e253ab5dda3211d00953c4bcb2cf8d3194
+K05	us	passage	35 USC 253(a)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partIII-chap25-sec253.htm	465bb157729bb4a4d09dd0ba6a33cb500410b0f35bc42350d84c8464c69eaf5c
+K05	ep	passage	EPC Art. 105a(1)	EPC 2020	https://www.epo.org/en/legal/epc/2020/a105a.html	8e75badc28f8743686d6c4e2e78140cf0473011dfe8e9d19329a01f671632769
+K05	ep	passage	EPC Art. 138(3)	EPC 2020	https://www.epo.org/en/legal/epc/2020/a138.html	848ba4c447520bd0bb7ff5b911d52c59a8a1279c4834e5688615802e269cb006
+K05	ep	passage	EPC R. 80	EPC 2020	https://www.epo.org/en/legal/epc/2020/r80.html	501402c1e58399513a5101bac07ba4de34350a78268620fa52025ccb027e8ce7
+K05	jp	passage	特許法 127	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	dff44a8e041e66fa6edf62ac3871e9486bc6cde035bab4c26d8f9c48939438e1
+K05	jp	passage	特許法 97(1)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	6e80e395b9b68107d48a00c57bef2ac7128a8b1835fecc63c6b867c2c3771dff
+K05,K22	kr	file	의안 2223731호 위원회의결안	2026-11-26 HWP	https://opinion.lawmaking.go.kr/better/atchFile/download/16218641	9a175dca116d26c9312ecb083ac6941908ce0810e0bd740e19cbaeb49cf69da8
+K05,K22	ep	passage	EPC Art. 105a(2)	EPC 2020	https://www.epo.org/en/legal/epc/2020/a105a.html	56e1d9aa218d9efcea286c319bc270fc521b2443d5114e0fa417b17be6af1876
+K05,K22	cn	passage	细则 73	2023-12-11	https://www.gov.cn/zhengce/content/202312/content_6921633.htm	014dd6558e48e853b51c9a5f0de8b04a28c4c13bac92cfbae88a3d852cfea942
+K06	kr	article	P:88:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	075c1a9ec9742646c6dd62323c817a2dc9d798118bcddc5ac1d286cf6a2c2547
+K06	kr	article	P:89:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	1f52558b603e493ec7f11e0470c0da0b614783aea60ac3759537933848a3bc78
+K06	kr	article	P:90:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	ca92f95ee24ee957b76a521eeb121e3b4e6f7f0ece5dddc379a6c307dae988e7
+K06	kr	article	P:92-5:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	136d0ebe6667dccfef9e99f3240bdcb15c145541c6c89db87e60847448d1c393
+K06	us	passage	35 USC 156(d)(1)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partII-chap14-sec156.htm	cbaead21e646d2314b1d64e0c0f6e58fa561793bb3df658b33c1a8899644c824
+K06	us	passage	35 USC 156(d)(5)(A)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partII-chap14-sec156.htm	f133952e4242b814a2709f42afbf5e592d3c954b71fc523d6839032151217f3e
+K06	us	passage	35 USC 156(f)(1)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partII-chap14-sec156.htm	67bd3af9b7121e5d1734ef8ad16a2fa3377b01e52b3c16cd44469742e6982585
+K06	ep	passage	Reg. 469/2009 Art. 3	2019-07-01	http://publications.europa.eu/resource/celex/02009R0469-20190701	4a2d239953e33773ebb34adf87d4f9d37fbbd64eaba53689499a92cd8530bc1f
+K06	ep	passage	Reg. 469/2009 Art. 7(1)	2019-07-01	http://publications.europa.eu/resource/celex/02009R0469-20190701	c0e3da19992d08d09f550829fc2da5cc0fc2e497d3c07a6f2f793ff894dc9a16
+K06	jp	passage	特許法 67(4)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	733f13f85ed7a5eace0af9bb5e41e078a12ab5a074e260d35fcf6ed4e1d409cc
+K06	jp	passage	特許法 67の5(3)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	8791fff0faf92eab7d5d06dc381c50e1868e73f371e0e60c7466619eb178940b
+K06	jp	passage	特許法 67の6	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	841435642dd8099044c0ba23d4fd0b293cad63e398071cdc7ce99551b145af01
+K06	cn	passage	细则 81	2023-12-11	https://www.gov.cn/zhengce/content/202312/content_6921633.htm	14552460c1e298f3b585bcdf8abbdf11abc70170f5a5deeece0bce0ff3df5326
+K06,K08,K09,K11,K12,K13,K17,K18,K21	kr	file	MOIP 심사기준	20260312 PDF 79,80,86,89,96,97,143,144,175,248,448,505,515,516,517,518,577,624,767,769,774,791,797	https://www.moip.go.kr/ko/kpoContFileDown.do?seq=4&fileNum=1	95cadbbd55022b7245355b5400f20c012aaafefa9433bba39f2c03619a8d50f4
+K06,K20	kr	amendment	P:20700	[시행 2025. 7. 22.] [법률 제20700호, 2025. 1. 21., 일부개정]	https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all	e1def2f0bd51ea682d8a7a50b8ec6a5278416ec22f5112fff674c6934cedfcc2
+K07	kr	article	P:132-2:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	e7f40793cab97b2ad39501ff02e1702ba7ff3f5fb5045bb5477503f6d5bc7033
+K07	kr	article	P:132-2:1:1	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	9e92c3a2b843d4c1aa8d714258b95735b9abbc9988ee4971c0184e59bb39019d
+K07	kr	article	P:132-2:1:2	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	0ef423a2e078d1cd83bb90054797de1fbc50f732f47dad6cbf0432286caedf8e
+K07	kr	article	P:132-2:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	ec445b01126788a46e71cc6adc1bb45bf1d41595bb2b293240778c1e06bf2ff1
+K07	kr	article	P:87:3:7	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	f648564e0ab527f1f46258436d7e21b25230b367e94e67daca2bee252184aa11
+K07	kr	article	P:133:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	bca53a6ef98be230fb611c9f91379674bdd347539dc9394869a5b8b34b22c781
+K07	kr	article	P:133:1:1	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	9c9d8b7201463a6560fc25adb213007faec64b2dd49675c2220d632284186a81
+K07	kr	article	P:63-2:0:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	71d29fe023035173b1cef775ae6cb7cb76dc4b0366486848d6bfabb2bec3d790
+K07	kr	case	2017후2819	대법원	https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282017%ED%9B%842819%29	c411380f6aeeda74d2508bb3a18a5e332163d39a0a2b3dcfa47265635aa8de99
+K07	kr	passage	개정이유 제14035호	2016-02-29	https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all	4789a53c08f44cd2a4c6a7452bfb85be44b35df075f1bd56bef3ee0b71aff964
+K07	us	passage	35 USC 302	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partIII-chap30-sec302.htm	ea1052dd1598618d02ad68d84aa91d006ccae77c5b8761f39355c458d19ecb26
+K07	us	passage	35 USC 311(b)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partIII-chap31-sec311.htm	65bb679271c9df9cea0e33927a144847cda4655451a7c2dbb3546af6e71edca3
+K07	us	passage	35 USC 321(b)-(c)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partIII-chap32-sec321.htm	9b8a3d54288744288cdc7960fc102d6980970b396fcfc52ccdb6996f7400408b
+K07	ep	passage	EPC Art. 100	EPC 2020	https://www.epo.org/en/legal/epc/2020/a100.html	08cf5a343689e372fc6930fc669e193a1d94605e8515b1e4802f2b7d4da2e30b
+K07	jp	passage	特許法 113	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	58ca56999132f53e589c48f58da741559dfaf0c402c451c0bbffec7038247371
+K07	jp	passage	特許法 123(2)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	c99a82a118f0ea80c9e8e62c5c7d53d807a3c8a096ed6e499d90a63a788ad609
+K07	cn	passage	细则 69	2023-12-11	https://www.gov.cn/zhengce/content/202312/content_6921633.htm	c07f8009beee62756128489f2e3dee9b9857bedd0cbc4e08fb18059b864a155f
+K07	cn	passage	专利法 45	2020-10-17	https://www.cnipa.gov.cn/art/2020/11/23/art_97_155167.html	82e03112c9aca1c07268d1666977b2a4931a0fe63ea3af3fc9b32f4a0fb9eb4d
+K07,K10	ep	passage	EPC Art. 99(1)	EPC 2020	https://www.epo.org/en/legal/epc/2020/a99.html	8bea94b9374afea9c9250f49c8b75ffe448c7cccd0e101c23df5e87e654d2f29
+K07,K15	kr	amendment	P:14035	[시행 2017. 3. 1.] [법률 제14035호, 2016. 2. 29., 일부개정]	https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all	75a756c27a51fb708eaa5392847ea32360d79d1fce9a1fca12e4a1eabd4f3f16
+K08	kr	article	P:54:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	73e31bc56da545fef2469aa2c3feecf152ba109506df218fc3a57d29ccaa9010
+K08	kr	article	P:55:3:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	fbea3b6c84a9571d0da80f999c3fdd07f25c82325f61b456fbe198c1e00c5be2
+K08	kr	article	P:96:1:3	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	8c3212eed5d8bcc978546f9c7aa06d07f6cfd33259e642eee2e48e9062eca98d
+K08	kr	article	P:98:0:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	06117f6bd5aa40208d1613b1a94ece859426068ea0140bf21a690540b324a929
+K08	kr	article	P:103:0:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	e9401f34c108d14c75c66abd37ed66f1879be4edcae899d71fcc68b2e5699e25
+K08	kr	article	P:105:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	059f0b2f31738dab3c290df86c9b61ee6b540ff82ca22947a0598d2b2dba6081
+K08	kr	article	P:129:0:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	b01826fc9fece62c8ae3717275091297365bc23ebfdd7ba47a339aa3f2c1237d
+K08	kr	article	D:51:1:0	20251128	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277191&efYd=20251128&chrClsCd=010202&ancYnChk=0	54893bb89e29a68904750df7fccb7a867c8de2f7ac947254b832263d989a9568
+K08	kr	article	D:100:0:0	20251128	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277191&efYd=20251128&chrClsCd=010202&ancYnChk=0	c9c6c4d28830fb2f857c32b78f5de57277fc70b35d96d164b6295edba34e7ebb
+K08	kr	amendment	P:11117	[시행 2012. 3. 15.] [법률 제11117호, 2011. 12. 2., 일부개정]	https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all	d48cef4779759325f941f9f290ff221eef551e37c75aa1aa64220dba527fdaaa
+K08	-	passage	Paris Convention 4B	Stockholm 1967	https://www.wipo.int/wipolex/en/text/288514	a2dc7f6d9b14590f41b5d1f13bd5817a341938603a0195f7c4866216ea8beac6
+K08	-	passage	한·중·일 선사용권 비교표 안내	2016-12-19	https://www.jpo.go.jp/news/kokusai/nityukan/nicchukan_senshiyou_hikaku.html	d5047b409645a58a0428807ee164c33f53119c6161c25116aab38941025b2f99
+K08	-	file	Group B+ 선사용권 보고서	2016-05-10 PDF 24	https://link.epo.org/web/group_b_plus_sub-group_prior_user_rights_en.pdf	ccc2506d9875959f1d06d47733bdae0966b60b6c362f7edf1d26e577d33a9b5c
+K08	-	file	한·중·일 선사용권 비교표	2016-12 PDF 3	https://www.jpo.go.jp/news/kokusai/nityukan/document/nicchukan_senshiyou_hikaku/comparativetable_jck_en.pdf	caea34705cbb03e1918ebd2e372fc2edf9afdddd449f957de5c7d262d00da080
+K08	us	passage	35 USC 273(a)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partIII-chap28-sec273.htm	289718d7f9131e1ab47aa4495b155a35be044527d8cff85fe25f68de858149b1
+K08	ep	passage	UPCA Art. 28	2013-02-19	http://publications.europa.eu/resource/celex/42013A0620%2801%29	9265f847b6ae1fb6319f5660e79026fce6334c04fd328dcf5c68dc475bb74fc8
+K08	ep	passage	PatG § 12(2)	2026-12-22	https://www.gesetze-im-internet.de/patg/__12.html	aecd11be4651b8d2a213643aa90d819bd63fbe6b12579c106c01053fe59d66dc
+K08	jp	passage	特許法 26	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	93f358bc02295fb6a84b481d2370af479a47f4ea19868ce6c395699caf50f404
+K08	jp	passage	特許法 79(1)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	9a0afec1e86efb10035e30d63b376aa0ab786954e3672422dca17bcda7e3c142
+K08	cn	passage	专利法 75(二)	2020-10-17	https://www.cnipa.gov.cn/art/2020/11/23/art_97_155167.html	161a7d2d14da3ae130bcf1eea77cb00d0189380b140237a45bcc8aa765b989fd
+K08,K12	cn	passage	细则 12	2023-12-11	https://www.gov.cn/zhengce/content/202312/content_6921633.htm	9555a0cb25a787e8808adcaff28a24fc06209c6f288bfb2e2506a859a3fa53ef
+K09	kr	article	P:201:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	a330107588aac5842a1d1b6b7b6e2a607a988ede5b186582bf64219343368148
+K09	kr	article	P:201:4:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	f806db86fd99bb3a68ffbcd5c960843688a16c8c086ae7f37ba16371e6ac4ebd
+K09	kr	article	P:17:0:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	972b306450d31fefc87636a6f5880923987a77535f4a0c34101492e3e89bbe03
+K09	kr	article	P:23:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	240ffce250976bdba75b051a5806babdea4ababbce39c41395df4e021575559b
+K09	kr	article	P:24:0:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	20784b65c98f56cbee47e9a4d48f9a45eaa311e5c2d79defc800553a97ab2c63
+K09	-	PCT	a48	a48(2)	https://www.wipo.int/en/web/pct-system/texts/articles/a48	733999e9d7f5b03ad65b906c2f6387f88f651190ff09918a1947e20c88ce646b
+K09	-	PCT	r49	r49.6	https://www.wipo.int/en/web/pct-system/texts/rules/r49	6ab5ea5acb62255dbabf06792bcf6c0488097a619fb1be6b278a569fbfdf33a1
+K09	-	PCT	r82bis	r82bis.2	https://www.wipo.int/en/web/pct-system/texts/rules/r82bis	eb5e95d328cae97d3c05da2a8b5c46c5677d75cccb062e8d693f2fef9e82b843
+K09	-	passage	PLT Art. 3(1)(b)	2000-06-01	https://www.wipo.int/wipolex/en/text/494543	e416465be42e0094e323f33214b7baf175713617f68803d18b9475d6f047e3e6
+K09	us	passage	35 USC 371(d)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partIV-chap37-sec371.htm	94d6832b580fa24cc12968020d9c351b48582684bb803d4db03c798b9f43fe95
+K09	us	passage	37 CFR 1.137(a)	2026-12-01	https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-01/title-37?part=1&section=1.137	33405d07d09bb9d49fa38807fce85570f4d69166587a13d4c2c1f2c5fe7666da
+K09	ep	passage	EPC R. 135(1)	EPC 2020	https://www.epo.org/en/legal/epc/2020/r135.html	965e329addd4aaabbce5770ceb2d04df163a1342c88cf804644dacc1f424339d
+K09	ep	passage	EPC R. 160(1)	EPC 2020	https://www.epo.org/en/legal/epc/2020/r160.html	260066b3eebdfb807930a8b38ea991d23536c72c2baa1cc6c400ca0de562a235
+K09	cn	passage	细则 120	2023-12-11	https://www.gov.cn/zhengce/content/202312/content_6921633.htm	38f906ae16784b41cf5515a0444a73fbab376b65c6fa35ce984bd290c92b8d45
+K09	cn	passage	细则 122	2023-12-11	https://www.gov.cn/zhengce/content/202312/content_6921633.htm	d0667136316a8d7381ee805bc2bd9942f1516687ed71791edd691853d6d7fa04
+K09,K13	-	passage	PLT Art. 12(1)	2000-06-01	https://www.wipo.int/wipolex/en/text/494543	6ee37ba0814dd3d4af419ddb790809793710be21a73cfb14d6caccca1efbd927
+K09,K13	jp	passage	特許法 184の4(4)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	1de9ec8fabbc4eb841ab9fbb0d38c47935248f07dc87b378c51c57513a0a3907
+K09,K13	cn	passage	细则 6	2023-12-11	https://www.gov.cn/zhengce/content/202312/content_6921633.htm	2c0adfa064c9fefa8911c99ae43cebc56430276bed66e207803f5658e9d4e3b3
+K09,K14	ep	passage	EPC Art. 121	EPC 2020	https://www.epo.org/en/legal/epc/2020/a121.html	ee5db5e9e9d4deee2addf135ba6de2e12bbfbd99c2a6a21c45c65785c6c59fe9
+K10	kr	article	P:163:0:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	4807df562dc8d260a3e19cf575380f5a87ff84d50d0dd2b3d34f0358dc22630f
+K10	kr	case	2012후1057	대법원	https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282012%ED%9B%841057%29	f95e301f7d04c475546d79eab6602b6bd8358212b563a81da2d83399ce36b0f3
+K10	us	passage	35 USC 315(e)(1)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partIII-chap31-sec315.htm	c4b18d1aefaf59e3b1d8ec0063f05408cc699aa2207238c2e60b83f7ead97123
+K10	us	passage	35 USC 325(e)(1)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partIII-chap32-sec325.htm	bb1a7b13955bb54e4118b533c71f44135e922a739230d7f014356e75e550d203
+K10	us	passage	35 USC 325(d)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partIII-chap32-sec325.htm	07e9276f68863254562d4a83394d7073966abf96c4e5ff4c88dd001c8865315f
+K10	us	passage	FR 2025-19580 § 42.108(e)	2025-10-17	https://www.govinfo.gov/content/pkg/FR-2025-10-17/html/2025-19580.htm	a3dad3f0fbdb651f6e158d9a53579dbb8b9eafb0b660cfff6078cca5549642b3
+K10	jp	passage	特許法 167	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	bdcb5d41330963669aa6758f054bca83e822ea670e78d5442c4e578ac80964dd
+K10	cn	passage	细则 70	2023-12-11	https://www.gov.cn/zhengce/content/202312/content_6921633.htm	91f04010dd9ef007ca27363d7f7caebe17405e7ab02828ef6104b7fdcf62bde4
+K11	kr	article	P:2:0:3	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	c384e4fad7335a3cca6788fc17cd5ad56fb60a1055716a37f2358b9cd9747de0
+K11	kr	article	P:94:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	01df89e3a33c84b2dfc3af3457f9f7c66076b58bd9c0e17a48ea19dc1dedfc49
+K11	kr	article	D:2:0:7	20251128	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277191&efYd=20251128&chrClsCd=010202&ancYnChk=0	55421b06993cd408ed6d5f5c8a154734d1a4ef04e5947c3f04f549cdaef8c677
+K11	kr	article	T:2:1:11	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279819&efYd=20251111&chrClsCd=010202&ancYnChk=0	a386bd5cfedc2598399291d6d6076eeda315008838b71b2f937984dbbd25fe84
+K11	kr	amendment	P:16804	[시행 2020. 3. 11.] [법률 제16804호, 2019. 12. 10., 일부개정]	https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all	d1e1222e9e7b614b88d052c227635e0893a81d69e2e3a5cc570e368b8bbe4db3
+K11	kr	passage	개정이유 제16804호	2019-12-10	https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all	8ac15613512e053817917d63cf27ceaf99e0a4426c3d418b58ab676e3bcf82bb
+K11	jp	passage	特許法 2(3)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	427c5371128e1939d02f531899d8a59af05f66b585a3b2c53d4c226f2ed8d434
+K12	kr	article	P:30:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	6f1fd62afc84afbeb47129b8df77d3103cb09b731f0177d1335da0bf93e83227
+K12	kr	article	P:30:1:1	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	8e7ed4f11ca3964774f736cb363a5cd18d14cd0d5d732bbd844d26bebf49a08c
+K12	kr	article	P:30:1:2	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	537404421b204fce25450d348ad8f674e20f8fd96fbc508dbb5de27d225c84e0
+K12	kr	article	P:54:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	73e31bc56da545fef2469aa2c3feecf152ba109506df218fc3a57d29ccaa9010
+K12	kr	article	P:55:3:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	fbea3b6c84a9571d0da80f999c3fdd07f25c82325f61b456fbe198c1e00c5be2
+K12	us	passage	35 USC 100(i)(1)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partII-chap10-sec100.htm	d36d82f128ce81829e1375f222e982c366f3aa976413b8f2f8bf5296fdf1a0b4
+K12	us	passage	35 USC 102(b)(1)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partII-chap10-sec102.htm	c0c4a5f41cd0076c1c0e086c09c0c0158bd48200cbefbef6e0675be03dd8204e
+K12	ep	passage	EPC Art. 55(1)	EPC 2020	https://www.epo.org/en/legal/epc/2020/a55.html	35abe5e80e5b199edcedd029e342787acb1c84be2f7bb63298a9ae4adc4edc46
+K12	ep	passage	G 3/98	2000-07-12	https://www.epo.org/en/boards-of-appeal/decisions/g980003ex1	88a52899efc27857e11211b243078fbc114250812ff31cb0519f8295360ea331
+K12	jp	passage	特許法 30(1)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	8b7fb7b47c28a0cfa2702413d47fc1a586dddbc459a591c81bab630125efe334
+K12	cn	passage	专利法 24	2020-10-17	https://www.cnipa.gov.cn/art/2020/11/23/art_97_155167.html	a3abcd726e0b71b395fdb1355a374f004db641849388b3616ecd887ce0b131ae
+K13	kr	article	P:17:0:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	972b306450d31fefc87636a6f5880923987a77535f4a0c34101492e3e89bbe03
+K13	kr	article	P:17:0:1	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	6fec72555220cbd308c272b45b9353368ca6fc88582bc58a1b1fe19453256be4
+K13	kr	article	P:67-3:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	4e6b2a30e706e61c9e019cd1982e6e8cfce9501cb05d0c5b775d57fe130ebe6d
+K13	kr	article	P:81-3:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	7288139d211b8ff8b67b18d2a55fe91afdba6971b1ee77b3a1c9521d59c9c2bb
+K13	kr	article	P:132-17:0:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	96649956521ab098902bb0ddea8151879549e9f8b03206dd4993b7d587bb5f96
+K13	kr	article	P:67-2:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	1f83cdac0dd47ffc5018b426efa0d2aafa7a19bc188a39c8c1eddc438ddf7c57
+K13	kr	article	P:54:5:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	3e7607f0fc4d54f55a6ad3ec28b11cbc768f8f5cf96c0310d6c72aaa5913612a
+K13	kr	article	P:54:6:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	c7fe150c25ee8b996d538b41149249e1a5769438c8d97570fd1a42859ab07b7f
+K13	kr	article	P:59:5:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	4668013520a0f843545e4c3b4fcb17f8ace6fd48fd0f65e224aed28a12db2e4b
+K13	kr	article	P:42-2:3:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	b2cd3122146261948daab8bc06577caee7a93e6448a9a3e6514708c9f2aaf7fe
+K13	kr	article	P:42-3:4:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	ee21f87c4e995068baff9b9d9cbe7b81eb2a1b16eb6ac525ce8b01368738ed20
+K13	kr	article	P:201:4:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	f806db86fd99bb3a68ffbcd5c960843688a16c8c086ae7f37ba16371e6ac4ebd
+K13	kr	article	P:206:3:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	e606160916a9339a203608b968a1b4d4e9570744ff634add1d392170d15cf104
+K13	kr	article	P:16:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	9764bf46c61c857e7dc666303e87a94637bdcbb834cd87e65accfce99a10c34e
+K13	kr	article	P:81-3:3:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	920b19e772ac981ca1c7dfc3604c5215231769454231d71a745dc75021250818
+K13	kr	article	P:23:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	240ffce250976bdba75b051a5806babdea4ababbce39c41395df4e021575559b
+K13	kr	article	P:24:0:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	20784b65c98f56cbee47e9a4d48f9a45eaa311e5c2d79defc800553a97ab2c63
+K13	kr	article	D:51:5:0	20251128	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277191&efYd=20251128&chrClsCd=010202&ancYnChk=0	49b4662b6fe101976e4696a593f7c3fe7153ad5a2751133a381c98c55eb55994
+K13	kr	article	Pr:9-4:3:0	20260514	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286191&efYd=20260514&chrClsCd=010202&ancYnChk=0	839167893f0e52609e22d6ef7123c3116fe97e7ce6bff9131cc04016db9df20e
+K13	kr	amendment	P:18505	[시행 2022. 4. 20.] [법률 제18505호, 2021. 10. 19., 일부개정]	https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all	3d9fa3d3d2faa7e11add4183ff8cefcf1427f0b989037051b752cd22564d8137
+K13	kr	amendment	P:21955	[시행 2027. 3. 16.] [법률 제21955호, 2026. 9. 15., 일부개정]	https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all	734cf7be70c0d94854708646dd62816576da3d7b4616cc54545f1807f76fe897
+K13	kr	amendment	F:2182	[시행 2027. 1. 1.] [총리령 제2182호, 2026. 12. 22., 일부개정]	https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=008560&lsRvsGubun=all	abe31a8376bfbe87608aa5f71c30a515129e4294a181e673c33c1e75c65449da
+K13	kr	case	2007다37219	대법원	https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282007%EB%8B%A437219%29	94449dd5bbdcd769a9d9b4727705db94ed2df4dbf6019bd6253d7b359a2630aa
+K13	kr	bill	2222678	2026-11-11	https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2222678/detailRP	e6913ba95f845208a711039d76e5a80e69b69e18d2ed9b1957ea6aa004e318fc
+K13	kr	passage	개정이유 제18505호	2021-10-19	https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all	e52b43b33a9343039bc25311adc5f3733b2231bc5a48ae9163644b6f6333bb3b
+K13	-	passage	PLT R. 13(3)	2006-01-01	https://www.wipo.int/wipolex/en/text/289512	508d76ef9a99bddbe0e68d32ee98f08252a1f2d68e3418ff4bce0a2d32e3246c
+K13	jp	passage	特許法 36の2(4)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	421931b707cfe6c6ddf34dbf99a6fa1b0370a331a272b85ade862b23ca6ddfc7
+K13	jp	passage	特許法 36の2(6)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	a855d151a9c40ed26f1c4545614c4237d7892a856e90bc8a013945f9baf28791
+K13	jp	passage	特許法 43(7)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	295867a1bd5dab8243e2cdc66aaa81727df3473d0a942653999cfa5e3049a98a
+K13	jp	passage	特許法 43(8)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	13de5fd922c42cbd3621959880ee2fe11202edcca8d5b274b6b1eecfa5e44019
+K13	jp	passage	特許法 108(4)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	660ca7e326e1af238e2ca923c7229b468d264675bca8fd949feef114ce12d710
+K13	jp	passage	特許法 112の2(1)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	6b0b6ad19a94a970c5bdebb861d5a696d21f019275ac0d372985072389781ccf
+K13	jp	passage	特許法 121(2)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	577946cf561acb66bc5ffc55c899be7e6098fcba187723873d11d74a095d7809
+K13	jp	passage	特許法 184の11(4)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	feb734f7013ce3a6c2cfa6b1e96af60144f468cd8d36b1efc4eb0ef02e2cd849
+K13	jp	passage	特許法 184の11(6)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	5b507e2d00db25d46ad829dfb627bdd5e72bfb8cd726ca60e986ca01cf976f39
+K13,K14	jp	passage	特許法 48の3(5)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	1b71bffe58e15c22c7710fb0f885136137735428e7cad842284722243c810533
+K14	kr	article	P:16:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	9764bf46c61c857e7dc666303e87a94637bdcbb834cd87e65accfce99a10c34e
+K14	kr	article	P:67-3:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	4e6b2a30e706e61c9e019cd1982e6e8cfce9501cb05d0c5b775d57fe130ebe6d
+K14	kr	article	P:67-3:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	785f67a654f7f66918040836bddd705638e8ff114e07fde860c15accd40540cf
+K14	kr	article	P:81-3:4:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	bca50ff697f473c0790d79c0e6b35f988873c752a2c22bc81f9569a9fb0eb87c
+K14	kr	article	P:81-3:5:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	cbf3a7600c3fd080051ae664e9f0d09aeb96ac2c41f410fc62d7d35542776f81
+K14	kr	article	P:81-3:6:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	9da928a4642f53b30d5049160dc7ed5d184dd69b55c0b051ab2ad830bda261ad
+K14	kr	article	P:181:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	9e1325c43132a6b353af83b8ce213e841f47f9f0d4b525c01c83e54edb6319bd
+K14	kr	article	P:182:0:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	b6b14640fe23db60958f6d5196d644e1619c0022e1c4f5203239a01c4d6bf016
+K14	kr	article	T:77:3:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279819&efYd=20251111&chrClsCd=010202&ancYnChk=0	64a26f8d7496a636c69db7fb3752d7c8e65cc1391b5f19d32b22a8878dae313e
+K14	us	passage	35 USC 41(c)(2)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partI-chap4-sec41.htm	6eca1d9b7d4f844c996cb42565ca7eadd6bdbe02e38b5fdec2722abab2f461c2
+K14	us	passage	35 USC 27	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partI-chap2-sec27.htm	aa2d140135fa21c95c1f928da7bb2c00b7cf7462605e21b92dce5b337a111135
+K14	ep	passage	EPC Art. 122(5)	EPC 2020	https://www.epo.org/en/legal/epc/2020/a122.html	0a5a1f0d2b7f811eeb88bd2a5c0c216ada11fd6b17ab3541d319497600fd2764
+K14	jp	passage	特許法 48の3(8)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	5a6d5369b45021dd0db6b336871d5d585f44a85c8b44117362318b387cb5751f
+K14	jp	passage	特許法 112の3(1)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	179277441194f9815cfbdd2276fb7645f8debc7ebe56b8ca1075a36869533ea2
+K14	jp	passage	特許法 175(1)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	96b1961a6251b3249fd9a5cd1ea2723661ae272157921483bcfa5a010b9e906c
+K15	kr	article	I:12:0:0	20251001	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277197&efYd=20251001&chrClsCd=010202&ancYnChk=0	d2e7eee7caca504ade4b07f45a0dfc41a7b7d90d83de7325997f439524135d6f
+K15	kr	article	I:13:1:0	20251001	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277197&efYd=20251001&chrClsCd=010202&ancYnChk=0	063226226073a438a34377b396b694bb014f7fe3a70c4d8e3259b37584841368
+K15	kr	article	I:13:2:0	20251001	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277197&efYd=20251001&chrClsCd=010202&ancYnChk=0	64c7c824501f2522c21078a5b7ef6185190b8a91a3dd0642e01b0fbaf2cc1f49
+K15	kr	article	I:13:3:0	20251001	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277197&efYd=20251001&chrClsCd=010202&ancYnChk=0	f816d8ff4476668f925a6eaed6ec2e482d948877a361bc51b1f1eb5ed1612e0d
+K15	kr	article	Id:7:0:0	20261208	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292503&efYd=20261208&chrClsCd=010202&ancYnChk=0	83100a8897130051e6fce5896ad159401b33324aca26d18c1a53faca8e0e5d90
+K15	kr	article	P:38:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	030d9c3fae703714623819ead32733d362df42b03d731fda2631c9686c2db0f2
+K15	kr	article	P:99-2:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	080d301aa45b132ef6969aeb5946e24037e24cd5ee0235da4d60675c7b82fb1a
+K15	kr	amendment	I:20197	[시행 2024. 8. 7.] [법률 제20197호, 2024. 2. 6., 일부개정]	https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=000312&lsRvsGubun=all	d9cb459c038b670e5682ecbbc5c2ce770046984e1ef80814e4398b140febab21
+K15	kr	bill	2212907	2025-09-11	https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2212907/detailRP	bb12274467dc4025fe909d9e6238cebc7fee18873704774e5f1d8f093cb731a9
+K15	kr	passage	개정이유 제20197호	2024-02-06	https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010202&lsId=000312&lsRvsGubun=all	60095daa72b0652b60734833cc7b94ad9c6e4bc5fd7f937df49665780f341e6c
+K15	kr	file	2011다77313	2014-11-13 PDF 12-14	https://file.scourt.go.kr//AttachDownload?file=1416555408577_163648.pdf&path=001&downFile=2011%EB%8B%A477313.pdf	ae86737785b3d03f0efb1edf0248bbd7e1832958245b097a008f4e6c1b542eea
+K15	ep	passage	ArbnErfG § 6(2)	2026-12-22	https://www.gesetze-im-internet.de/arbnerfg/__6.html	1d2ba5939c7eec4d788fc66e9e2a3a5c68264e374f5f90c1531a43af4e00e5b3
+K15	jp	passage	特許法 35(3)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	2e8165ac71cc9adb860b29ed5ae2a11fa5a10795689c7f43229fbc2088c58842
+K16	kr	article	I:16-2:4:0	20251001	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277197&efYd=20251001&chrClsCd=010202&ancYnChk=0	33efd7c0260c500bf62cb7e12c5884957644434ac3719a0b9da8330b78512308
+K16	kr	article	I:16-2:5:0	20251001	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277197&efYd=20251001&chrClsCd=010202&ancYnChk=0	5d8a297a41511cacd30bccb2e51a2ca45afbc04b24222dd0b13fa898b7204dc7
+K16	kr	article	I:16-2:8:0	20251001	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277197&efYd=20251001&chrClsCd=010202&ancYnChk=0	0ba80233c8dc0d76df852d981229d6b2e668548469a9185ce4a76240760cbe69
+K16	kr	article	Id:7-3:3:0	20261208	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292503&efYd=20261208&chrClsCd=010202&ancYnChk=0	62dd0dea451c4f17f1a7ebd89f02a4c58ff8b24cdb25420d9514bb7ccbde9131
+K16	kr	article	P:101:1:1	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	903553511e2b10671a547210fa8e5932d77e35381771099c40c22f9e75108c23
+K16	kr	article	P:38:4:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	6279e750e4949e4c8e75815d7ffb2260c8b7eed7ea8e6a04ee261c0d1505d76b
+K16	kr	release	직무발명 제도개선 방안	2026-06-25	https://m.korea.kr/briefing/pressReleaseView.do?newsId=156768181	4a2e01fee313b05cb0cf62310392ba364b80674f66962fbcc73deda1d80a8f5e
+K16	kr	passage	특허권 등의 등록령 제15조	2025-10-01	https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=277549&efYd=20251001&chrClsCd=010202&ancYnChk=0	e84cfca3b014b89a4c43722d196f8b2e68004a38600615ab5b41363950aca171
+K17	kr	article	P:34:0:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	18fc5ef7dda0ae8deabfe9e398b2013ae9895c661d0ea57629633c1d14b2c1f1
+K17	kr	article	P:35:0:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	0e161e825a58c7e9d5fcbfc217d9a04b923cc78a634e3e3507df1ca3506fdda8
+K17	kr	article	P:62:0:2	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	8cd33ab77e8055f75f77355129b84b6f5e24d2ff2a537b0ba78ff812bfbf313d
+K17	kr	article	P:133:1:2	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	2f16be3f3f2e1ed8ab9b49ea2e7bb6b779c9530a1de914f243f0e1b0060c2113
+K17	kr	article	P:99-2:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	080d301aa45b132ef6969aeb5946e24037e24cd5ee0235da4d60675c7b82fb1a
+K17	kr	article	P:63-2:0:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	71d29fe023035173b1cef775ae6cb7cb76dc4b0366486848d6bfabb2bec3d790
+K17	kr	article	P:38:4:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	6279e750e4949e4c8e75815d7ffb2260c8b7eed7ea8e6a04ee261c0d1505d76b
+K17	kr	article	P:30:1:2	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	537404421b204fce25450d348ad8f674e20f8fd96fbc508dbb5de27d225c84e0
+K17	ep	passage	EPC Art. 61(1)	EPC 2020	https://www.epo.org/en/legal/epc/2020/a61.html	fb4ef6134e5787b05b38c4b1182dd2886c1a160578d30f3f357edf99e5bbe76a
+K17	ep	passage	G 3/92	1994-06-13	https://www.epo.org/en/boards-of-appeal/decisions/g920003ex1	24e5ef7eb491a0fa0afde5fadbb2fbb3c2c6638fcc02fb674cc99729b7eca6c2
+K18	kr	article	P:66-2:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	d340f137168198c18c19efd045f263c4cd58d2d53b4ba52e91cd9fe8ed9824ca
+K18	kr	article	P:66-2:3:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	38b51af7791d4d416ebe6d7b1a383f751c93b6a8f675050184b7c09ef6d3f46f
+K18	kr	article	P:66-2:4:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	b49677af1505eb881d6b886b8a5e1974cecdc5cab8751e88d0a3058926265339
+K18	kr	article	P:66-2:6:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	9b118b6996466671bb2b575d81d2aca96f49c95a47f2b860598563f8921977cd
+K18	kr	article	P:47:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	c97d77d57e88b40201fceb111a795d5ca8201a6450873640c0d9097763a46830
+K18	kr	article	P:136:12:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	4b986f16692621389be1fb111dd04209a2be692152888d797fb2f642290b60de
+K18	kr	article	P:136:13:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	dd0b47e909a9048d7f972e0bf5a0da3224ba121e12569ca5b1874f9608f869d1
+K18	kr	amendment	P:18409	[시행 2021. 11. 18.] [법률 제18409호, 2021. 8. 17., 일부개정]	https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all	39bfa95fc081da7f8ec606869b927bf0512673df0eeefcf2fa5d980817bc6bed
+K18	kr	passage	개정이유 제18409호	2021-08-17	https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all	0bc4b147739ce89534198a43ecd52c69a15d04d9317d884faa6c48804bf20003
+K18	kr	passage	특허법 시행령 제19조제2항	2026-12-21	https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291085&efYd=20261221&chrClsCd=010202&ancYnChk=0	cc1afb4d53458912dff54e9c6e9f9557cf34e1f10c28e4e4828c19dd3471f57a
+K18	kr	passage	공보발행업무 취급규정 제12조·제13조	2026-09-23	https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000283678	b9ae57bafa602fa0ed0c0e48e271313242eff6b15000b419ca22fd527f61b7d3
+K18	us	passage	MPEP 1302.04	R-01.2024	https://www.uspto.gov/web/offices/pac/mpep/s1302.html	a2c649b78805dbdf7cf21383ba7f41506f80efef27c1799944785bbcb1a7ceb6
+K18	ep	passage	EPC R. 71(3)-(6)	EPC 2020	https://www.epo.org/en/legal/epc/2020/r71.html	16195233fdc5488dd7a890b3e34e83cbbab9a1ebc005e3322fbf00a79e411ea5
+K18	jp	file	審査ハンドブック 2002	2026-12-22	https://www.jpo.go.jp/system/laws/rule/guideline/patent/handbook_shinsa/document/index/02.pdf	59c3d1912a9f56019ae8dfabd2be8c0be4f846c10f419f3a7ee03d4e737f6452
+K18	cn	passage	细则 57	2023-12-11	https://www.gov.cn/zhengce/content/202312/content_6921633.htm	e3e59e5596907cfe039a42377797a30e6ec6c2b6a93d17871314c89da94b9f0f
+K19	kr	article	P:135:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	b28883f363c8df48f45b9926f9ca0168a36df5b5f5b02f7d83010f4c0516a615
+K19	kr	article	P:135:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	05495adff997ca3c441794321967ba7efce5ba07c9554f75c474218b77b7693e
+K19	kr	article	P:133:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	bca53a6ef98be230fb611c9f91379674bdd347539dc9394869a5b8b34b22c781
+K19	kr	case	2012후4162	대법원	https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282012%ED%9B%844162%29	2f5026f165840777a56fbfdc90949049b0be66ff975e45cc4f820abb280eef8e
+K19	kr	case	2016후366	대법원	https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282016%ED%9B%84366%29	4c7deb9a5e6059e64353b8db016b7e54759cf8e71437ef1f67621a64a7204798
+K19	kr	case	2010후289	대법원	https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282010%ED%9B%84289%29	a64cd4e7c9e1b32663cc8af0e27bfdbd8ca6a35101c6667b2168b206407dddcc
+K19	kr	passage	대법원 2007후2766	2007-10-11	https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282007%ED%9B%842766%29	be0b6f3dc9b1f4c6f86a252be5a290c85a6e5857e4502424cb00849fb169cfe0
+K19	kr	file	2024후10436	2025-09-11 PDF 5	https://www.scourt.go.kr/sjudge/1758070457206_095417.pdf	77edf71749b1b7471fb877953e3732a0d261d1dec322ab49ca49f56d7898e7ca
+K19,K23	kr	case	2010다95390	대법원	https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282010%EB%8B%A495390%29	5a5ad07f88e0c8c5347259247b61d7c54ca5e7f2e7619be2f7e79ec2008b18d6
+K20	kr	article	P:127:0:1	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	ebb51edaee17864ed3fba3db6d5fd4e230850562dde7f8108305b939d64e5b7f
+K20	kr	article	P:2:0:3	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	c384e4fad7335a3cca6788fc17cd5ad56fb60a1055716a37f2358b9cd9747de0
+K20	kr	case	2014다42110	대법원	https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282014%EB%8B%A442110%29	1405a969e6d4022ec48f4e645f7e1e0531a840ecc708f118c8d77a06fb86cf94
+K20	kr	case	2025다202970	대법원	https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282025%EB%8B%A4202970%29	17f1d926571c077f10ec34bdf703e6b05e74aac110adf4ca7ed0280fedaf8521
+K20	kr	file	2019다222782	2019-10-17 PDF 6	https://www.scourt.go.kr/sjudge/1571622846339_105406.pdf	531beb4fc245551e2b3d1015992e8775175d24fac3f9947f1d363129b287d37e
+K20	us	passage	35 USC 271(f)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partIII-chap28-sec271.htm	64cf2638ea1fa6775457cc4f52221ca8de8020159d96b92c65cd43b55331ecee
+K21	kr	article	P:51:3:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	4af772eab20d6228765d52ae49f70a4875f3879739b94214c8d39de5f86385ce
+K21	kr	article	P:47:1:3	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	9ff710f3031f47798ffe6da58298fc36af83707e637d6738cd487ad58a58e93a
+K21	kr	article	P:67-2:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	1f83cdac0dd47ffc5018b426efa0d2aafa7a19bc188a39c8c1eddc438ddf7c57
+K21	kr	article	P:67-2:1:2	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	784d7208029924d7159db7109802155c850e5c4ed7f8640cebbf584bbebb644d
+K21	kr	article	P:67-2:3:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	a6e63321b7fdebb81832aa584145a21f1b23f84ddc86c8b94cd5df5c1867a90f
+K21	kr	article	P:170:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	8b37a592209597344f80155a9e5a479486c3d04d994aeb62be0b9e0f71dbb00b
+K21	kr	article	P:52:1:2	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	3b90455a4582f6e13b3326ad88cd9b9a762de64f58bf730c789951b40660cc8b
+K21	kr	article	U:11:0:0	20251001	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277207&efYd=20251001&chrClsCd=010202&ancYnChk=0	b5a3fa8b46afa362c9db84188e971c68a170b5a9383ee6eab01ec52728a421f4
+K21	kr	article	U:15:0:0	20251001	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277207&efYd=20251001&chrClsCd=010202&ancYnChk=0	851b8bbcb40ac57ccdfe903399a27d7a28f41d0307f7aff1632529bcf2b7cef4
+K21	kr	article	D:49:1:0	20251128	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277191&efYd=20251128&chrClsCd=010202&ancYnChk=0	41d96c018898582d8df29762dfc4fa4bbdfe9be3b5c328fdcaf10fc8eb9a0c58
+K21	kr	article	D:49:2:0	20251128	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277191&efYd=20251128&chrClsCd=010202&ancYnChk=0	5afbe805fe78c65f42f6ff9cf43f82b64f5d942d2a32dc38c292646ffea2cc28
+K21	kr	article	D:49:3:0	20251128	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277191&efYd=20251128&chrClsCd=010202&ancYnChk=0	055b4869f24a36ea456f6546f8784372edf09dc59b1640673a9289ff90397d49
+K21	kr	article	D:119:0:0	20251128	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277191&efYd=20251128&chrClsCd=010202&ancYnChk=0	bc4faa62ae2782773c8fd1b7695899824801e91dfda10337f2e063da5f5374d9
+K21	kr	article	D:64:1:0	20251128	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277191&efYd=20251128&chrClsCd=010202&ancYnChk=0	67c194ae15fa6c6cfaca9b5645ee3a7849c5faac51abe17f2c8e97ede19503f4
+K21	kr	article	D:48:4:3	20251128	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277191&efYd=20251128&chrClsCd=010202&ancYnChk=0	0a916f3af3a9621e4cd01f3459df151372dcb7ac5bbd219a9d2ac2cc6e42056c
+K21	kr	article	T:42:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279819&efYd=20251111&chrClsCd=010202&ancYnChk=0	3457b3de4a1dbecb4f89898fe83aad28eb1e0da371952e44edcdd9bc2b74350e
+K21	kr	article	T:42:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279819&efYd=20251111&chrClsCd=010202&ancYnChk=0	5893be7f53faf32b74df9e878e14bdcc0a133593e7fde66b995ed327bbda10a1
+K21	kr	article	T:42:3:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279819&efYd=20251111&chrClsCd=010202&ancYnChk=0	6791e50878320aed8d5293b9103be26bd043ffe1bbc0260d2c8a1767b43c59b6
+K21	kr	article	T:42:5:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279819&efYd=20251111&chrClsCd=010202&ancYnChk=0	73e2259990a12cc6c7831e7ce16d4182be5a14be53a39d57253731969d078ada
+K21	kr	article	T:115:0:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279819&efYd=20251111&chrClsCd=010202&ancYnChk=0	0ee9a7da522c15830970a75be5a8f3320b7f2be1b34cff6b7e6c7259d6e1ce26
+K21	kr	article	T:40:1:3	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279819&efYd=20251111&chrClsCd=010202&ancYnChk=0	847d6f18e285e5d3be45bf2580535dd0d6a0ef0ba79766277f1cf3789786df64
+K21	kr	article	T:55-2:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279819&efYd=20251111&chrClsCd=010202&ancYnChk=0	0fce7c7633f708cdb8b8a8e4b9b872e38a38cf0111d429c206c60cc853321e20
+K21	kr	amendment	P:6411	[시행 2001. 7. 1.] [법률 제6411호, 2001. 2. 3., 일부개정]	https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all	d77b32b35e1e4083ca6ad8893b4b4c79c50664139f00eb5cadd2ac9a93fde7dd
+K21	kr	amendment	P:9381	[시행 2009. 7. 1.] [법률 제9381호, 2009. 1. 30., 일부개정]	https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all	2967523f2fde5331752f09160b8851e1ae9f9813c14558f568123d32eca6db94
+K21	kr	passage	개정이유 제9381호	2009-01-30	https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all	09094852d98ed0f8d9e87dc924f7efcaa9364e04129d25e2b731389253c42a81
+K21	kr	file	MOIP 상표심사기준	20251210 PDF 122	https://www.moip.go.kr/ko/kpoContFileDown.do?seq=7&fileNum=1	3eb9f532ccddad69813fc000cfe42f0735aba91ca60de9e670ccb8855bd53053
+K21	us	passage	37 CFR 1.114(d)	2026-12-01	https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-01/title-37?part=1&section=1.114	704dd3a99d7a1e3270a569575192e50ad72b44df614fac791fc9e99792a8e3ce
+K21	ep	passage	EPC R. 137(3)	EPC 2020	https://www.epo.org/en/legal/epc/2020/r137.html	275ebeb03efc639b6e400639a722af616aa85d62a5923d344532b4c271bc548c
+K21	ep	passage	RPBA Art. 12(6)	2024-01-01	https://www.epo.org/en/legal/epc/2020/rpba.html	88661b989876758113d77643c9ba6602623c2aaa54e21c4d7a94d36d107faff4
+K21	jp	passage	特許法 53(3)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	bf358b7c5155bc1104b036b22522ed53ea1707be488a74d2853b02eaca62791e
+K21	jp	passage	特許法 17の2(1)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	75c36add7c4136e89ee9b7c289441d6157ef101498a2a926fa2d0b643c9d01ca
+K21	jp	file	審査基準 第I部第2章第7節	2026-12-22 PDF 6	https://www.jpo.go.jp/system/laws/rule/guideline/patent/tukujitu_kijun/document/index/01_0207.pdf	a49781dc2634de39bbb5383af9232bbff4141f3596a15a0fb3ef613fc05f846c
+K21	cn	passage	细则 66	2023-12-11	https://www.gov.cn/zhengce/content/202312/content_6921633.htm	5e970da7a5c2ad98bfee5d237d032f7e3a663097aecd584fc9cf05ee68f1c4ac
+K22	kr	article	P:136:2:1	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	c0fbc36379fee344f6d49a2eb2794c705c9104a54b7b3d0ffda2beff42020597
+K22	kr	article	P:136:2:2	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	043ef651edb4bb663ad4016e7825bd611d99e99844e3cb3134472c162b07dfe6
+K22	kr	article	P:136:7:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	b75a0a82f36db1772e3d82b1e998c84ac2a9039c6e84325b4967ded396aa6b5a
+K22	kr	article	P:132-13:2:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	b08f062e14f481d857483e098840f688bcfd1d7f38e796a3f4a1694d298a997c
+K22	kr	article	P:132-3:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	92ea9a859c5555e9d65ef6facd956faa31910478e8da1ed8063ebee2f1b4d8cc
+K22	kr	article	P:133-2:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	240e37f4faab450bde08bade85c550b9460aaab8818caf132f7f1175c70c2f8b
+K22	kr	article	P:159:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	900b2c6d5d9de8efa43ce5386ca5c3d1d10bda786cd1d942a8c4d4cb5f61ce70
+K22	kr	article	P:186:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	f844733af0f7b17d8735455938d9957a43a930062b06b7a4fb6378107b1421b9
+K22	kr	amendment	P:14035	[시행 2017. 3. 1.] [법률 제14035호, 2016. 2. 29., 일부개정]	https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all	75a756c27a51fb708eaa5392847ea32360d79d1fce9a1fca12e4a1eabd4f3f16
+K22	kr	case	2016후2522	대법원	https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282016%ED%9B%842522%29	5e5fa9a0dba1079f3ddd211d4a37c9a1683ffb473bddf89014073593abf467c1
+K22	kr	bill	2214307	2025-11-17	https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2214307/detailRP	2e48c40b74c3075feee86db98f005c4e9d5f87d97841f690b2ca76c9d45f77d6
+K22	kr	bill	2223731	2026-12-08	https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2223731/detailRP	a73d884458158efce06ec387151b7bd54714feea40b3dc512c4e03be7c70ea2c
+K22	kr	file	의안 2214307호 검토보고서	2026-03 HWP	https://opinion.lawmaking.go.kr/better/atchFile/download/10469317	97db45ea17e47b7443369dd0245c434b33e06734dc187a0d5711f95cbba88b57
+K22	kr	file	의안 2223731호 법사위 검토보고서	2026-12-08 HWP	https://opinion.lawmaking.go.kr/better/atchFile/download/16208409	450fc1d1f99423868aae0964b150d1191b65ab30b9b4d1a3d76d2febeb88bd6d
+K22	us	passage	84 FR 16654	2019-04-22	https://www.govinfo.gov/content/pkg/FR-2019-04-22/html/2019-08022.htm	b0d7ded01bedbb1ec3690278619412de885b88e7be93092402a715cdef55c106
+K22	us	passage	35 USC 315(d)	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title35/html/USCODE-2024-title35-partIII-chap31-sec315.htm	fb36f9c30b5579cd3381b1da87512eaf93e0558be891444bcb3bb4e424bbbc45
+K22	ep	passage	EPC R. 93(1)	EPC 2020	https://www.epo.org/en/legal/epc/2020/r93.html	f8ba53c5cdb2e574d02b6bd4bfa60eb795babeeedd3f6e32575428bdb4f7dbba
+K22	ep	passage	PatG § 64(1)	2026-12-22	https://www.gesetze-im-internet.de/patg/__64.html	799c3f0178da53b956af095001bb8e39a46db57f0ec57125b39a7d94f91a7f41
+K22	jp	passage	特許法 126(2)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	c53cc29fcfca84d377031f3b80e03aef1fd3068e43afa0028a6d538db31223b5
+K22	jp	passage	特許法 164の2(1)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	c109d710ca4de47754535eeb2dc6c64a132b4702425ad92757d177c06adff46b
+K22	jp	passage	特許法 120の5(1)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	482455edeae3d3d04a236799f1211947133849eb8dd7de596cedd20b52a198ba
+K22	jp	passage	特許法 120の5(2)	20260624	https://laws.e-gov.go.jp/api/2/law_data/334AC0000000121_20260624_508AC0000000046?response_format=xml	196fc93187c04eadd433e543286071a21ddfa82babc32b99d250c79fe5fe0ca9
+K23	kr	article	A:2:0:0	20251001	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277199&efYd=20251001&chrClsCd=010202&ancYnChk=0	d526f704a0ec78124426e4e31c7f0d1ede2a1e74d7c427ff6d87cfdabd470625
+K23	kr	article	A:8:0:0	20251001	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277199&efYd=20251001&chrClsCd=010202&ancYnChk=0	4b77c593f6765a66587f3ba58706a23c8c85105a83ed93a31bf1f6fc4cd9cf66
+K23	kr	article	P:186:1:0	20251111	https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279827&efYd=20251111&chrClsCd=010202&ancYnChk=0	f844733af0f7b17d8735455938d9957a43a930062b06b7a4fb6378107b1421b9
+K23	kr	case	2010다108104	대법원	https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282010%EB%8B%A4108104%29	b91b95fd457e72ce6d6f87ffee0d0a36eb39b42675e5eac3168818541f9dcc06
+K23	kr	bill	2105075	2020-11-06	https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2105075/detailRP	4dfc90752ccd653492cd678eaa5b74e5c69e6b888e1e963e2c52f5ba529ca9fe
+K23	kr	bill	2202604	2024-08-07	https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2202604/detailRP	ee5c6cb70c10b6d017339e227e639c7f6915d9f071f778e395431fbfd16c1b83
+K23	kr	bill	2210297	2025-05-01	https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2210297/detailRP	90bd4ff6f261d31539505cb79510cfab089c21141e459f3000aaece3d9d4ca44
+K23	kr	passage	민사소송법 제24조	2026-10-02	https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290113&efYd=20261002&chrClsCd=010202&ancYnChk=0	0744cf4d6ca16f005e2f044030df3a6872239769f01fab7fe325bc8cb5ad9bbc
+K23	kr	passage	민사소송법 제87조	2026-10-02	https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290113&efYd=20261002&chrClsCd=010202&ancYnChk=0	a9926bda72e2afdd71b81b83ed54d85413386b66133f1d2e92022b7592d496ae
+K23	kr	passage	법원조직법 제28조의4	2026-10-02	https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290233&efYd=20261002&chrClsCd=010202&ancYnChk=0	c9089b1ebc0efbcc5f98d2e83feb674121c264314ce1bc61d90c33e6a0b00004
+K23	kr	passage	헌재 2010헌마740	2012-08-23	https://www.law.go.kr/%ED%97%8C%EC%9E%AC%EA%B2%B0%EC%A0%95%EB%A1%80/%282010%ED%97%8C%EB%A7%88740%29	d953418b69629a4b807b7d98818fdc83b1c577a522ec04234e0d7cb4cb3a72e1
+K23	kr	file	의안 2105075호 검토보고서	2021-02 HWP	https://opinion.lawmaking.go.kr/better/atchFile/download/4944517	20c25159da7dbe7647c14645d688b7e79cb4e108cd3b18d738b9f36be9ca3bb5
+K23	kr	file	의안 2202604호 원문	2024-08-07 HWP	https://opinion.lawmaking.go.kr/better/atchFile/download/7867439	bd1d7b32cfbfe50ab3e17abed1433b61e69052a07ba832ec5f032e491d94918e
+K23	kr	file	의안 2210297호 원문	2025-05-01 HWP	https://opinion.lawmaking.go.kr/better/atchFile/download/7962021	a3c2803c2bd8ada38e84bca9dba0c4e9e41facf0c291905683e9614757f66176
+K23	us	passage	28 USC 1654	2024	https://www.govinfo.gov/content/pkg/USCODE-2024-title28/html/USCODE-2024-title28-partV-chap111-sec1654.htm	cd7d432522804c8d6a864973dacd62936500887bb781c19f372af1750b74de08
+K23	us	passage	37 CFR 11.5(a)	2026-12-01	https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-01/title-37?part=11&section=11.5	262ce56231c415609da118c5db7844f1b76baf131cad9ca11978e82c68b51aec
+K23	ep	passage	UPCA Art. 48	2013-02-19	http://publications.europa.eu/resource/celex/42013A0620%2801%29	b9ef640981664fad7ca75396f3d937783520a21e8bb469180903cfc37d4f3475
+K23	ep	passage	PAO § 3(2)	2026-12-22	https://www.gesetze-im-internet.de/patanwo/__3.html	f15f1962cee24a63abb60149ce35c6b1bdfd88855ae542e9f8a62023a453dd3a
+K23	ep	passage	PAO § 4(1)	2026-12-22	https://www.gesetze-im-internet.de/patanwo/__4.html	155b674e6eb7e49a5cfee9a7d559231886bc6fc141aa0084526272d5c219e0c7
+K23	ep	passage	PatG § 113	2026-12-22	https://www.gesetze-im-internet.de/patg/__113.html	95383649e2c66b8c5be3637fea53d6dc764924cfcc98f876bf35cb3f85dca393
+K23	ep	passage	PatG § 143(3)	2026-12-22	https://www.gesetze-im-internet.de/patg/__143.html	9e75285d53402163a9d0e05abf7ae2e7b9c8292271e6ee61d177bf02d592da91
+K23	ep	passage	ZPO § 78(1)	2026-12-22	https://www.gesetze-im-internet.de/zpo/__78.html	aeca835e3019eaf3ee268710a7eaf8e9f0b40df748d73bd61ea309bdc0a501b8
+K23	jp	passage	弁理士法 2(6)	20260521	https://laws.e-gov.go.jp/api/2/law_data/412AC0000000049_20260521_504AC0000000048?response_format=xml	dcd3109fba0f8f9de5b2532c0e488c00047fcb01ca4669b42dc1439b26b8a938
+K23	jp	passage	弁理士法 5(1)	20260521	https://laws.e-gov.go.jp/api/2/law_data/412AC0000000049_20260521_504AC0000000048?response_format=xml	5b9b2e69ed75d8863fa8842229e876cbb1f813bb8c8bfa534747470c117bad18
+K23	jp	passage	弁理士法 6	20260521	https://laws.e-gov.go.jp/api/2/law_data/412AC0000000049_20260521_504AC0000000048?response_format=xml	1924247dede653515993361ed7a40860734037e0ed292e751ab339c4fcc8dc0e
+K23	jp	passage	弁理士法 6の2(1)	20260521	https://laws.e-gov.go.jp/api/2/law_data/412AC0000000049_20260521_504AC0000000048?response_format=xml	36f3b1a8abdc9f357439a0325841d6fe6606ac9ae6fd35187838bfdfcfc429a2
+K23	jp	passage	弁理士法 6の2(2)	20260521	https://laws.e-gov.go.jp/api/2/law_data/412AC0000000049_20260521_504AC0000000048?response_format=xml	d45a85fa4621609fb599737c6c59c5e5e58fe589cbb8cf6b805ba46c3ea6099d
+K23	jp	passage	弁理士法 6の2(3)	20260521	https://laws.e-gov.go.jp/api/2/law_data/412AC0000000049_20260521_504AC0000000048?response_format=xml	5ec2f458183d380527e1222858efc04d79f0b16b0bb27d7b37bb62011b9fe598
+K23	jp	passage	弁理士法 15の2(1)	20260521	https://laws.e-gov.go.jp/api/2/law_data/412AC0000000049_20260521_504AC0000000048?response_format=xml	8df855876ad1d01b9f1e4cf8386defa232cfd9aba86c239ace9901444261d00c
+K23	cn	passage	民诉法解释 87 (2022)	2022-04-10	https://www.court.gov.cn/fabu/xiangqing/353651.html	371a87ba9ed1ff4c6af074bf4d7f8a9a9e41a20748ba95b1306f0f59a1fc8ead
+K23	cn	passage	法释〔2018〕1号 33	2018-02-06	https://www.court.gov.cn/zixun/xiangqing/80342.html	56baca0a404e5f6bb4e1ffe724cd95c52aad8b0d4342f4a72aef5527e4d081ab
